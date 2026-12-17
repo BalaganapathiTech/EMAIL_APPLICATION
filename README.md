@@ -65,6 +65,3 @@ MyEmail.log
 - The window may freeze briefly while sending.
 - Only Gmail's SMTP server is configured.
 
-## Credits
-
-Based on code downloaded from GitHub, with a redesigned interface by Balaganapathi.
